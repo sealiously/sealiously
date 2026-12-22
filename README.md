@@ -7,7 +7,7 @@ ile sp713 i like seals, jazz, and roblox <br>
 
 lvl 500+ comp/cas ipad player <br>
 kda% 4.9067 | wr 58.15% <br>
-prs: kda 24/0/10 | dmg 8445 | heal 4485
+prs: kda 24/0/10 | dmg 8827 | heal 4485
 
 t4 sub sword <br>
 sometimes i play other characters in opens <br>
