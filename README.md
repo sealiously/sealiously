@@ -12,5 +12,7 @@ prs: kda 24/0/10 | dmg 8827 | heal 4485
 t4 sub sword <br>
 sometimes i play other characters in opens <br>
 <br>
-dc tag:  ringedyuki <br>
+<br>
+
+dc tag:  <ins>ringedyuki</ins> <br>
 <br>
